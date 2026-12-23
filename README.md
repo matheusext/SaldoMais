@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./images/saldomais-icon.png" alt="Ícone do SaldoMais" width="88" height="88" style="border-radius:18px;" />
+<img src="./images/saldomais-icon.png" alt="Ícone do SaldoMais." width="88" height="88" style="border-radius:18px;" />
 <h1>SaldoMais</h1>
 
 <p><strong>Gastos claros, decisões inteligentes.</strong></p>
